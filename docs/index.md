@@ -12,6 +12,27 @@ clang --target=m68k-amigaos -O2 hello.c -o hello
 clang --target=m68k-amigaos -mcpu=68020 -O2 window.c -o window
 ```
 
+## Contents of the SDK
+
+The SDK has these parts:
+
+- The C library. This is [picolibc](https://github.com/clang-retro/picolibc)
+  with an AmigaOS layer (startup code, `malloc`, files and time). The
+  compiler-rt builtins are also in the sysroot. All of these are 68000 code.
+- The AmigaOS headers. These are compatible with Hyperion's NDK 3.2. They
+  are made from the AROS headers, with the changes and additions of the
+  SDK. Refer to [The AmigaOS headers](headers.md).
+- `libamiga.a`. This library has a stub for each OS library function. It
+  also has the helper functions of amiga.lib, debug.lib, ddebug.lib and
+  reaction.lib.
+- Examples, and scripts that run programs in vamos and FS-UAE.
+
+You can redistribute all of the files. No file comes from the NDK. The
+SDK uses the NDK only to make sure that its headers agree with the NDK.
+`tools/amiga-ndk.py` can install the headers of the NDK in place of the
+SDK headers. You must supply your own copy of the NDK. The script does
+not download the NDK, and CI does not use the script.
+
 <div class="grid cards" markdown>
 
 -   :material-rocket-launch: **Write programs**
