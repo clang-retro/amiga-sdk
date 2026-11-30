@@ -1,5 +1,8 @@
 # amiga-sdk
 
+[![built with clang-retro](https://clang-retro.github.io/assets/brand/badges/built-with.svg)](https://clang-retro.github.io/)
+[![target: AmigaOS](https://clang-retro.github.io/assets/brand/badges/amiga.svg)](https://clang-retro.github.io/amiga-sdk/)
+
 An SDK for classic AmigaOS programs (Kickstart 1.3 to 3.x, every 68k CPU)
 built with clang from [clang-dos/llvm](https://github.com/clang-dos/llvm)
 (`--target=m68k-amigaos`). It has:
