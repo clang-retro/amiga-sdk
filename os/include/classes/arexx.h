@@ -2,7 +2,7 @@
 #define CLASSES_AREXX_H
 /*
     arexx.class: an ARexx host port as a BOOPSI object.
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef REACTION_REACTION_H

@@ -2,7 +2,7 @@
 #define GADGETS_DATEBROWSER_H
 /*
     datebrowser.gadget: a month calendar.
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef REACTION_REACTION_H

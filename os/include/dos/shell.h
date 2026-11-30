@@ -2,7 +2,7 @@
 #define DOS_SHELL_H
 /*
     Shell extensions of AmigaOS 3.2: command history and line input.
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef EXEC_TYPES_H

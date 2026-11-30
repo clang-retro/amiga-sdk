@@ -6,8 +6,8 @@
 #   BIN=... LLVM_SRC=... PICOLIBC_SRC=... ./build-sysroot.sh OUT
 #
 #   BIN           directory with clang, llvm-ar and the other LLVM tools
-#   LLVM_SRC      clang-dos/llvm checkout (compiler-rt)
-#   PICOLIBC_SRC  clang-dos/picolibc checkout
+#   LLVM_SRC      clang-retro/llvm checkout (compiler-rt)
+#   PICOLIBC_SRC  clang-retro/picolibc checkout
 #   WORK          build directory (default: ./build-amigaos)
 #   AROS_SRC      AROS checkout (optional; by default tools/fetch-aros.sh
 #                 fetches the headers of the tested commit into WORK)

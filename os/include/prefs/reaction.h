@@ -2,7 +2,7 @@
 #define PREFS_REACTION_H
 /*
     ReAction preferences file (ENV:Sys/reaction.prefs).
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef EXEC_TYPES_H

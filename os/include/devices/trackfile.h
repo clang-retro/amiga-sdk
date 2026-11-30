@@ -2,7 +2,7 @@
 #define DEVICES_TRACKFILE_H
 /*
     trackfile.device: disk image files as trackdisk units (AmigaOS 3.2).
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef EXEC_TYPES_H

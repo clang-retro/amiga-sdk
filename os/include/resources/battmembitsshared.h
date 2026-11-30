@@ -2,7 +2,7 @@
 #define RESOURCES_BATTMEMBITSSHARED_H
 /*
     battmem.resource: bits shared by all operating systems (64 and up).
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 /* Set when the shared bits have lost their contents */

@@ -2,7 +2,7 @@
 #define TOOLS_TEXTEDIT_FILETYPES_H
 /*
     TextEdit file type plugins (syntax highlighting per file type).
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef TOOLS_TEXTEDIT_PLUGIN_H

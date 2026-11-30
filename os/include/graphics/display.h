@@ -2,7 +2,7 @@
 #define GRAPHICS_DISPLAY_H
 /*
     Old (V1.x) custom chip display register bits.
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef EXEC_TYPES_H

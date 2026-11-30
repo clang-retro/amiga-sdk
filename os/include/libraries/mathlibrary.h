@@ -2,7 +2,7 @@
 #define LIBRARIES_MATHLIBRARY_H
 /*
     Base of the IEEE math libraries (mathieeedoubbas.library and friends).
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef EXEC_TYPES_H

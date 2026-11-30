@@ -2,7 +2,7 @@
 #define LIBRARIES_TRANSLATOR_H
 /*
     translator.library error codes (Translate() returns these).
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef EXEC_TYPES_H

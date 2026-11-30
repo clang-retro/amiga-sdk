@@ -4,10 +4,10 @@
 [![target: AmigaOS](https://clang-retro.github.io/assets/brand/badges/amiga.svg)](https://clang-retro.github.io/amiga-sdk/)
 
 An SDK for classic AmigaOS programs (Kickstart 1.3 to 3.x, every 68k CPU)
-built with clang from [clang-dos/llvm](https://github.com/clang-dos/llvm)
+built with clang from [clang-retro/llvm](https://github.com/clang-retro/llvm)
 (`--target=m68k-amigaos`). It has:
 
-- the C library: [picolibc](https://github.com/clang-dos/picolibc) with
+- the C library: [picolibc](https://github.com/clang-retro/picolibc) with
   an AmigaOS layer (startup code, `malloc`, files, time), and the
   compiler-rt builtins, all built for the 68000;
 - the AmigaOS headers, compatible with Hyperion's NDK 3.2, built from the
@@ -25,7 +25,7 @@ the NDK, and CI does not use it.
 
 ## Using it
 
-The clang-dos toolchain package has the sysroot in `m68k-amigaos/`, next
+The clang-retro toolchain package has the sysroot in `m68k-amigaos/`, next
 to `bin/`, with the C library, the AmigaOS headers and `libamiga.a`.
 Then:
 
@@ -105,7 +105,7 @@ conversions (see [os/README.md](os/README.md)).
 
 ## Building the sysroot
 
-    BIN=/path/to/clang-dos/bin LLVM_SRC=/path/to/llvm \
+    BIN=/path/to/clang-retro/bin LLVM_SRC=/path/to/llvm \
     PICOLIBC_SRC=/path/to/picolibc ./build-sysroot.sh m68k-amigaos
 
 builds picolibc and the builtins (with meson, ninja and cmake), and the
@@ -113,8 +113,8 @@ AmigaOS headers and `libamiga.a` (with `tools/aros-ndk.py`), into
 `m68k-amigaos/include`, `m68k-amigaos/fd` and `m68k-amigaos/lib`. The
 AROS headers are fetched by `tools/fetch-aros.sh` at a tested commit
 (about 30 MB, headers only), or set `AROS_SRC` to an AROS checkout. Set
-`NDK=NDK3.2.lha` to install the NDK's headers instead. The clang-dos
-toolchain package (clang-dos/dos-sdk) runs this script.
+`NDK=NDK3.2.lha` to install the NDK's headers instead. The clang-retro
+toolchain package (clang-retro/dos-sdk) runs this script.
 
 ## Testing
 

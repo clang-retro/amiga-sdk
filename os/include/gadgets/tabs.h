@@ -2,7 +2,7 @@
 #define GADGETS_TABS_H
 /*
     tabs.gadget: a row of file-folder style tabs.
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef INTUITION_INTUITION_H

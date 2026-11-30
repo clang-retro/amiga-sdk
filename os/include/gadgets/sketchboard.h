@@ -2,7 +2,7 @@
 #define GADGETS_SKETCHBOARD_H
 /*
     sketchboard.gadget: a small paint area (used by the icon editor).
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef REACTION_REACTION_H

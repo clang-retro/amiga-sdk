@@ -2,7 +2,7 @@
 #define GRAPHICS_GRAPHINT_H
 /*
     Old graphics interrupt server node (graphics.library private use).
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef EXEC_NODES_H
