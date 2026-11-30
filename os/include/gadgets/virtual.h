@@ -2,7 +2,7 @@
 #define GADGETS_VIRTUAL_H
 /*
     virtual.gadget: a scrollable view onto a larger layout group.
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef REACTION_REACTION_H

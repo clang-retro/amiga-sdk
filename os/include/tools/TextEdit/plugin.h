@@ -2,7 +2,7 @@
 #define TOOLS_TEXTEDIT_PLUGIN_H
 /*
     TextEdit plugins: the header at the start of every plugin file.
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef EXEC_TYPES_H

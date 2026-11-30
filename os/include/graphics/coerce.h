@@ -2,7 +2,7 @@
 #define GRAPHICS_COERCE_H
 /*
     Flags for CoerceMode() (graphics.library V39).
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef EXEC_TYPES_H

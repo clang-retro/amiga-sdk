@@ -3,6 +3,6 @@
 /*
     battmem.resource: bits reserved for Amiga UNIX (32..63).
     None are defined.
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 #endif /* RESOURCES_BATTMEMBITSAMIX_H */

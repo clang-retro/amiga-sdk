@@ -2,7 +2,7 @@
 #define GADGETS_LISTVIEW_H
 /*
     listview.gadget: a simple list of text lines.
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef EXEC_NODES_H

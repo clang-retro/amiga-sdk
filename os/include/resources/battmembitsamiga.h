@@ -2,7 +2,7 @@
 #define RESOURCES_BATTMEMBITSAMIGA_H
 /*
     battmem.resource: bits used by AmigaOS only.
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 /* Set when the battery-backed memory has lost its contents */

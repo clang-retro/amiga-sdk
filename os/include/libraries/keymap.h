@@ -2,7 +2,7 @@
 #define LIBRARIES_KEYMAP_H
 /*
     keymap.library: key map structures and raw key codes.
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef DEVICES_KEYMAP_H

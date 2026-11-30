@@ -2,7 +2,7 @@
 #define GADGETS_TEXTEDITOR_H
 /*
     texteditor.gadget: a multi-line text editor (BOOPSI).
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 
     Attributes and methods share one number space; some numbers are
     used twice, once by an attribute and once by a method, or by two

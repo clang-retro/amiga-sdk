@@ -2,7 +2,7 @@
 #define TOOLS_TEXTEDIT_EXTENSION_H
 /*
     TextEdit extension plugins.
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef TOOLS_TEXTEDIT_PLUGIN_H

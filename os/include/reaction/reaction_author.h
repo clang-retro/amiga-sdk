@@ -2,7 +2,7 @@
 #define REACTION_REACTION_AUTHOR_H
 /*
     Definitions for authors of ReAction classes.
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef EXEC_TYPES_H

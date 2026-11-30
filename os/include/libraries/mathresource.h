@@ -3,7 +3,7 @@
 /*
     MathIEEE.resource: lets a math coprocessor board supply its own
     versions of the IEEE math library functions.
-    Part of the clang-dos Amiga SDK; written for it.
+    Part of the clang-retro Amiga SDK; written for it.
 */
 
 #ifndef EXEC_TYPES_H
