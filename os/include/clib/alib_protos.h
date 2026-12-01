@@ -66,8 +66,9 @@ VOID AddTOF(struct Isrvstr *i, LONG (*p)(APTR args), APTR a);
 VOID RemTOF(struct Isrvstr *i);
 VOID waitbeam(LONG b);
 
-/* Motorola FFP number conversions (not in this libamiga.a: the FLOAT
- * values are FFP numbers, which this compiler does not use) */
+/* Motorola FFP number conversions. The FLOAT values hold FFP bits, not
+ * IEEE bits: use mathffp.library to calculate with them. Refer to
+ * docs/ffp.md for the string formats. */
 FLOAT afp(CONST_STRPTR string);
 VOID arnd(LONG place, LONG exp, STRPTR string);
 FLOAT dbf(ULONG exp, ULONG mant);
@@ -87,7 +88,8 @@ CxObj *HotKey(CONST_STRPTR description, struct MsgPort *port, LONG id);
 struct InputEvent *InvertString(CONST_STRPTR str, CONST struct KeyMap *km);
 VOID FreeIEvents(struct InputEvent *events);
 
-/* ARexx (not in this libamiga.a yet) */
+/* ARexx variable interface. GetRexxVar and SetRexxVar need
+ * rexxsyslib.library V45 or later. */
 BOOL CheckRexxMsg(CONST struct RexxMsg *rexxmsg);
 LONG GetRexxVar(CONST struct RexxMsg *rexxmsg, CONST_STRPTR name, STRPTR *result);
 LONG SetRexxVar(struct RexxMsg *rexxmsg, CONST_STRPTR name, CONST_STRPTR value, LONG length);

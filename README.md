@@ -9,7 +9,7 @@ operate on Kickstart 1.3 to 3.x and on all 68k CPUs. The SDK has a C
 library, the AmigaOS headers and stubs for the OS libraries. You can
 redistribute all of its files.
 
-Completeness: 99% ([how we measure it](docs/completeness.md))
+Completeness: 100% ([how we measure it](docs/completeness.md))
 
 ## Quick start
 

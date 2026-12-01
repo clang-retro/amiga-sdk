@@ -26,6 +26,7 @@ nav:
   - "The AmigaOS headers": headers.md
   - "Building the sysroot": building.md
   - "Testing": testing.md
+  - "FFP and ARexx functions": ffp.md
   - "Completeness": completeness.md
   - "Not done yet": status.md
   - "Contributing": contributing.md

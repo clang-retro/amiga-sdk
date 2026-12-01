@@ -74,6 +74,9 @@ libraries, written for this SDK (`os/alib`):
 
 `ACrypt`, `FastRand` and `RangeRand` compute what AmigaOS's do, as in
 AROS (AROS Public License); the rest is written for this SDK.
-`examples/alibtest.c` checks them. Not there yet: the ARexx variable
-functions (`CheckRexxMsg`, `GetRexxVar`, `SetRexxVar`) and the FFP
-conversions (see [os/README.md](../os/README.md)).
+`examples/alibtest.c` checks them.
+
+The ARexx variable functions (`CheckRexxMsg`, `GetRexxVar`, `SetRexxVar`)
+and the FFP conversions (`afp`, `arnd`, `dbf`, `fpa`, `fpbcd`) are in
+`libamiga.a` too. `examples/ffptest.c` checks them. Refer to
+[FFP and ARexx functions](ffp.md) for their limits.
