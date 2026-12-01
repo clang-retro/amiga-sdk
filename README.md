@@ -9,6 +9,8 @@ operate on Kickstart 1.3 to 3.x and on all 68k CPUs. The SDK has a C
 library, the AmigaOS headers and stubs for the OS libraries. You can
 redistribute all of its files.
 
+Completeness: 99% ([how we measure it](docs/completeness.md))
+
 ## Quick start
 
 The sysroot is in the clang-retro toolchain package. Compile a program
@@ -22,6 +24,7 @@ with this command:
 - [The AmigaOS headers](os/README.md)
 - [Building the sysroot](docs/building.md)
 - [Testing](docs/testing.md)
+- [Completeness](docs/completeness.md)
 - [Not done yet](docs/status.md)
 - [Documentation site](https://clang-retro.github.io/amiga-sdk/)
 

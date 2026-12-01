@@ -10,6 +10,8 @@
 - `python3 -m unittest discover -s tests` checks the stub generator and
   the LHA reader. With `AMIGA_NDK_ARCHIVE=path/to/NDK3.2.lha` (your own
   copy) it also installs the NDK headers. Nothing is downloaded.
+- `python3 tools/completeness.py` counts the NDK 3.2 items that the SDK
+  supplies (see [Completeness](completeness.md)).
 - `tools/ndk-compare.py` compares the SDK's headers with an NDK you have
   (see [os/README.md](../os/README.md)).
 
