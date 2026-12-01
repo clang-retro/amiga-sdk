@@ -1,6 +1,6 @@
 # Completeness
 
-**Completeness: 99%** (1709 of 1717 items), compared with Hyperion's
+**Completeness: 100%** (1717 of 1717 items), compared with Hyperion's
 NDK 3.2.
 
 This page tells you how we measure this value. You can do the
@@ -26,8 +26,8 @@ or one library base. Each item has the same weight.
 | Headers | NDK C header | 223 | 223 | 100% |
 | Libraries | OS library or device function | 1301 | 1301 | 100% |
 | Bases | Library base in `proto/*.h` | 76 | 76 | 100% |
-| Link libraries | amiga.lib, debug.lib, ddebug.lib, reaction.lib function | 109 | 117 | 93.2% |
-| **Total** | | **1709** | **1717** | **99.5%** |
+| Link libraries | amiga.lib, debug.lib, ddebug.lib, reaction.lib function | 117 | 117 | 100% |
+| **Total** | | **1717** | **1717** | **100%** |
 
 The README shows the total, rounded down to a full percent.
 
@@ -73,12 +73,8 @@ An item is one function that the NDK declares in these headers:
 A function is supplied when a source file in `os/alib/` defines it. A
 name that two headers declare counts one time.
 
-These 8 functions are not supplied:
-
-- `afp`, `arnd`, `dbf`, `fpa`, `fpbcd`: they convert Motorola FFP
-  numbers. Clang does not use FFP numbers.
-- `CheckRexxMsg`, `GetRexxVar`, `SetRexxVar`: the ARexx variable
-  functions.
+All of these functions are supplied. Some have limits. Refer to
+[FFP and ARexx functions](ffp.md).
 
 ## Not counted
 
@@ -120,9 +116,8 @@ Other options:
 - `--json OUT`: write the result to a JSON file.
 - `--check PCT`: exit with status 1 if the total is less than `PCT`.
 
-`tests/test_completeness.py` runs the tool in CI. The test fails if a
-missing item is not in the "Not provided" list of
-[The AmigaOS headers](headers.md).
+`tests/test_completeness.py` runs the tool in CI. The test fails if an
+item is missing.
 
 ## Update this page
 

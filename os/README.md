@@ -59,12 +59,15 @@ classes. `LibDoGadgetMethodA()` uses
 V37. They are tested in FS-UAE on Kickstart 1.3, 2.04 and 3.1 with
 `examples/alibtest.c`.
 
+## Limits
+
+- `GetRexxVar` and `SetRexxVar` need rexxsyslib.library V45 or later
+  (AmigaOS 3.9, 3.1.4 or 3.2). With an older one they return error 14.
+  The value of `GetRexxVar` is at most 255 characters long.
+- The FFP conversions (`afp`, `arnd`, `dbf`, `fpa`, `fpbcd`) use the
+  SDK's string formats. Refer to [docs/ffp.md](../docs/ffp.md).
+
 ## Not provided
 
-- The Motorola FFP conversions of amiga.lib (`afp`, `arnd`, `dbf`, `fpa`,
-  `fpbcd`): they work on FFP numbers, which clang does not use. They are
-  declared, but not in `libamiga.a`.
-- The ARexx variable functions (`CheckRexxMsg`, `GetRexxVar`,
-  `SetRexxVar`). They are declared, but not in `libamiga.a` yet.
 - The 1.x amiga.lib stdio functions: `clib/alib_stdio_protos.h` is empty,
   as in NDK 3.2. Use the C library.
