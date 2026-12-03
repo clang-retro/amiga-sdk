@@ -1,7 +1,12 @@
 # Testing
 
-- `vamos hello` (from `pip install amitools machine68k==0.3.0`) runs CLI
-  programs without a ROM.
+- `vamos hello` (from `pip install amitools machine68k greenlet`) runs CLI
+  programs without a ROM. amitools 0.10.1 needs machine68k 0.5 or later.
+- `vamos -C 68020 abitest` runs `examples/abitest.c` on a 68020. Compile
+  it with `-mcpu=68020 -O2`. It checks 32-bit divides: on the 68020 and
+  later, clang makes `divs.l` and `divu.l` for them. A clang before
+  clang-retro/llvm commit f430c45 encodes these divides incorrectly. Then
+  the divide writes the remainder to `d0`, and abitest shows `FAIL`.
 - `tools/fsuae-test.sh` boots a Workbench disk in FS-UAE under Xvfb with a
   host folder as `DH1:` and takes a screenshot. Kickstart ROMs and
   Workbench disks are your own and are never committed.

@@ -1,7 +1,7 @@
 // Exercises the AmigaOS ABI pieces: NDK headers, OS calls through stubs and
 // through register-variable inline asm (which loads d2/d3/a6), locals that
 // live across those calls, globals in data and bss hunks, struct return and
-// pointer returns.
+// pointer returns, and 32-bit divides.
 #include <exec/types.h>
 #include <exec/execbase.h>
 #include <dos/dos.h>
@@ -46,6 +46,24 @@ static struct Big __attribute__((noinline)) makeBig(long x) {
   return r;
 }
 
+// Splits a count of seconds into hours, minutes and seconds as HHMMSS. On
+// the 68020 and later, clang makes 32-bit divides (divs.l and divu.l) with
+// the quotient in a register that is not d0. Before clang-retro/llvm PR 86,
+// the encoding of these divides also wrote the remainder to d0.
+static long __attribute__((noinline)) hms(long t, long h, long m) {
+  long hr = t / h, rest = t - hr * h, mn = rest / m;
+  return hr * 10000 + mn * 100 + (rest - mn * m);
+}
+
+// The unsigned version of hms.
+static unsigned long __attribute__((noinline))
+uhms(unsigned long t, unsigned long h, unsigned long m) {
+  unsigned long hr = t / h, rest = t - hr * h, mn = rest / m;
+  return hr * 10000 + mn * 100 + (rest - mn * m);
+}
+
+volatile long vsec = 4000, vhour = 3600, vmin = 60; // the compiler cannot see these
+
 int counter = 5;       // data hunk
 static char buffer[64]; // bss hunk
 const char *names[] = {"zero", "one", "two"}; // data with relocations
@@ -69,6 +87,11 @@ int main(int argc, char **argv) {
     buffer[i] = 'a' + i % 26;
   if (buffer[30] != 'e')
     ok = 0;
+  if (hms(vsec, vhour, vmin) != 10640 || uhms(vsec, vhour, vmin) != 10640) {
+    say("divide: ");
+    hex(hms(vsec, vhour, vmin));
+    ok = 0;
+  }
   counter += argc;
   struct Library *lib = OpenLibrary((STRPTR) "dos.library", 0);
   if (lib != (struct Library *)DOSBase)
