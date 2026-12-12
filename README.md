@@ -13,13 +13,27 @@ Completeness: 100% ([how we measure it](docs/completeness.md))
 
 ## Quick start
 
-The sysroot is in the clang-retro toolchain package. Compile a program
-with this command:
+Install the compiler and the AmigaOS sysroot with one command
+(Linux x86_64):
 
-    clang --target=m68k-amigaos -O2 hello.c -o hello
+```sh
+curl -fsSL https://clang-retro.github.io/install.sh | sh -s -- amiga
+export PATH="$HOME/.local/opt/clang-retro/bin:$PATH"
+clang --config=amiga.cfg -O2 hello.c -o hello
+```
+
+Or use the Docker image (any host that runs Docker):
+
+```sh
+docker run --rm -v "$PWD:/src" ghcr.io/clang-retro/amiga clang -O2 hello.c -o hello
+```
+
+Refer to [Installing](docs/install.md) for all of the options, and to
+[Building](docs/building.md) to build the sysroot yourself.
 
 ## Documentation
 
+- [Installing](docs/install.md)
 - [Using the SDK](docs/using.md)
 - [The AmigaOS headers](os/README.md)
 - [Building the sysroot](docs/building.md)
