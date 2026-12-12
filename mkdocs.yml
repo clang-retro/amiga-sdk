@@ -22,6 +22,7 @@ extra:
 
 nav:
   - "Home": index.md
+  - "Installing": install.md
   - "Using the SDK": using.md
   - "The AmigaOS headers": headers.md
   - "Building the sysroot": building.md
