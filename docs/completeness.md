@@ -89,8 +89,8 @@ not count them:
   files from `os/functions/*.def`.
 - The Autodocs, the examples and the tools.
 
-The toolchain items in [Not done yet](status.md) (for example, C++)
-are not NDK API items. This value does not include them.
+The toolchain items in [Not done yet](status.md) (for example, FPU code
+generation) are not NDK API items. This value does not include them.
 
 ## Do the measurement
 

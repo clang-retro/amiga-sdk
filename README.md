@@ -6,7 +6,8 @@
 The Amiga SDK lets you make classic AmigaOS programs with clang from
 [clang-retro/llvm](https://github.com/clang-retro/llvm). The programs
 operate on Kickstart 1.3 to 3.x and on all 68k CPUs. The SDK has a C
-library, the AmigaOS headers and stubs for the OS libraries. You can
+library, the C++ library (C++26, with exceptions), the AmigaOS headers and
+stubs for the OS libraries. You can
 redistribute all of its files.
 
 Completeness: 100% ([how we measure it](docs/completeness.md))
@@ -35,6 +36,7 @@ Refer to [Installing](docs/install.md) for all of the options, and to
 
 - [Installing](docs/install.md)
 - [Using the SDK](docs/using.md)
+- [C++](docs/cxx.md)
 - [The AmigaOS headers](os/README.md)
 - [Building the sysroot](docs/building.md)
 - [Testing](docs/testing.md)
