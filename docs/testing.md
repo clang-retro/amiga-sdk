@@ -7,6 +7,10 @@
   later, clang makes `divs.l` and `divu.l` for them. A clang before
   clang-retro/llvm commit f430c45 encodes these divides incorrectly. Then
   the divide writes the remainder to `d0`, and abitest shows `FAIL`.
+- `vamos -m 4096 cxx26` runs `examples/cxx26.cpp`, the C++26 test of
+  libc++ (refer to [C++](cxx.md)). Compile it with
+  `clang++ --config=amiga.cfg -std=c++26 -Os`. It shows `PASS` at the
+  end. It needs more memory than the vamos default, thus `-m 4096`.
 - `tools/fsuae-test.sh` boots a Workbench disk in FS-UAE under Xvfb with a
   host folder as `DH1:` and takes a screenshot. Kickstart ROMs and
   Workbench disks are your own and are never committed.

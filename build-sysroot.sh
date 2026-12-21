@@ -1,7 +1,8 @@
 #!/bin/sh
 # Build the m68k-amigaos sysroot: picolibc with its AmigaOS layer, the
-# compiler-rt builtins (both for the 68000, so they run on every 68k Amiga),
-# and the AmigaOS headers and libamiga.a, built from AROS.
+# compiler-rt builtins and the C++ libraries (all for the 68000, so they run
+# on every 68k Amiga), and the AmigaOS headers and libamiga.a, built from
+# AROS.
 #
 #   BIN=... LLVM_SRC=... PICOLIBC_SRC=... ./build-sysroot.sh OUT
 #
@@ -13,9 +14,12 @@
 #                 fetches the headers of the tested commit into WORK)
 #   NDK           NDK3.2.lha (optional): install Hyperion's NDK headers in
 #                 place of the SDK's, as tools/amiga-ndk.py does
+#   CXX           no: do not build the C++ libraries (build-libcxx.sh)
 #
 # OUT gets include/ (the C library and AmigaOS headers), fd/, lib/crt0.o,
-# lib/libc.a, lib/libm.a, lib/libamiga.a and lib/libclang_rt.builtins.a.
+# lib/amiga.ld, lib/libc.a, lib/libm.a, lib/libamiga.a,
+# lib/libclang_rt.builtins.a, and the C++ libraries: include/c++/v1, and
+# libc++, libc++abi and libunwind in lib and lib/eh.
 # Everything in it can be redistributed.
 set -e
 out=${1:?usage: build-sysroot.sh OUT}
@@ -39,7 +43,7 @@ meson setup "$WORK/picolibc" "$PICOLIBC_SRC" \
 ninja -C "$WORK/picolibc" install >>"$WORK/picolibc.log" 2>&1 ||
   { grep -E 'error|FAILED' "$WORK/picolibc.log" | head -20; exit 1; }
 cp -R "$WORK/picolibc-install/include/." "$out/include/"
-for f in crt0.o libc.a libm.a; do
+for f in crt0.o amiga.ld libc.a libm.a; do
   cp "$WORK/picolibc-install/lib/$f" "$out/lib/"
 done
 
@@ -80,5 +84,9 @@ cp "$WORK/os/lib/libamiga.a" "$out/lib/"
 
 if [ -n "$NDK" ]; then
   python3 "$here/tools/amiga-ndk.py" --sysroot "$out" --archive "$NDK" --bin "$BIN"
+fi
+# The C++ libraries (libc++, libc++abi, libunwind), unless CXX=no.
+if [ "${CXX:-yes}" != no ]; then
+  BIN=$BIN LLVM_SRC=$LLVM_SRC WORK=$WORK sh "$here/build-libcxx.sh" "$out"
 fi
 echo "sysroot written to $out"
