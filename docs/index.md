@@ -57,7 +57,7 @@ not download the NDK, and CI does not use the script.
 
     ---
 
-    The sysroot ships in the [clang-retro toolchain package](https://clang-retro.github.io/dos-sdk/toolchain/), or [build it yourself](building.md).
+    The sysroot ships in the [clang-retro toolchain package](https://clang-retro.github.io/toolchain/toolchain/), or [build it yourself](building.md).
 
 </div>
 
