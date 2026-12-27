@@ -15,4 +15,4 @@ The parts taken from AROS keep the AROS Public License (see
 and the random number functions in `os/alib/exec.c`.
 
 Each contributor keeps the copyright in their own work and contributes
-it under the same license; see [CONTRIBUTING.md](../CONTRIBUTING.md).
+it under the same license; refer to [CONTRIBUTING.md](../CONTRIBUTING.md).

@@ -20,9 +20,9 @@
   the LHA reader. With `AMIGA_NDK_ARCHIVE=path/to/NDK3.2.lha` (your own
   copy) it also installs the NDK headers. Nothing is downloaded.
 - `python3 tools/completeness.py` counts the NDK 3.2 items that the SDK
-  supplies (see [Completeness](completeness.md)).
+  supplies (refer to [Completeness](completeness.md)).
 - `tools/ndk-compare.py` compares the SDK's headers with an NDK you have
-  (see [os/README.md](../os/README.md)).
+  (refer to [os/README.md](../os/README.md)).
 
 The examples run in FS-UAE on Kickstart 1.3 (A500), 2.04 (A3000) and 3.1
 (A500 and A1200), with Workbench 1.3, 2.x and 3.1.
